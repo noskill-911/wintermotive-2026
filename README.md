@@ -24,7 +24,7 @@
 
 <img src="m23.gif" height="124" alt="Motiv 23"> <img src="m24.gif" height="124" alt="Motiv 24"> 
 
-<img src="m25.gif" height="124" alt="Motiv 25"> 
+<img src="m25.gif" height="124" alt="Motiv 25"> <img src="m26.gif" height="124" alt="Motiv 26"> 
 
 ## Bildnachweise
 
